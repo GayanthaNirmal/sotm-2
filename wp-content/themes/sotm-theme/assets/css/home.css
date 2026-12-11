@@ -1,0 +1,11 @@
+/* Page-specific CSS for home. External dependencies are loaded from common.css. */
+
+/* Fix: make home ENTER button visible when original button/background colors match. */
+.home .preloader-w .explore-btn-w .explore-btn svg path:first-child {
+  fill: #111111 !important;
+  stroke: #ffffff !important;
+}
+.home .preloader-w .explore-btn-w .explore-btn,
+.home .preloader-w .explore-btn-w {
+  color: #ffffff !important;
+}

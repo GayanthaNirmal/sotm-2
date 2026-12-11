@@ -1,0 +1,7 @@
+/* Page-specific CSS for work. External dependencies are loaded from common.css. */
+
+/* Work page safety fix: keep content visible even if an animation/preloader script fails. */
+[data-page="work"], .work {
+  visibility: visible !important;
+  opacity: 1;
+}
